@@ -1,0 +1,15 @@
+/** CSS Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+	--bg: #00071b;
+	--bg-highlight: #1a2535;
+	--primary: yellow;
+	--accent: orange;
+}
+
+body {
+	margin: 0
+}
