@@ -1,3 +1,7 @@
+<script lang="ts">
+	import MapIcon from "~icons/feather/map";
+</script>
+
 <div class="header">
 	<div class="flex-row-for-bg-positioning">
 		<div class="flat-bg-wrapper">
@@ -10,6 +14,21 @@
 			</p>
 		</div>
 	</div>
+
+	<div class="location">
+		<MapIcon class="text-text text-md" />
+		<p class="text-text text-right text-md">
+			<a
+				href="https://www.gunnsbushcamp.co.nz/"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				Gunns Bush Camp
+			</a>
+			<br />
+			<span class="text-sm">Waimate</span>
+		</p>
+	</div>
 </div>
 
 <style>
@@ -20,6 +39,9 @@
 		background-size: cover;
 		background-position: 30% 50%;
 		overflow: clip;
+
+		display: flex;
+		flex-direction: column;
 	}
 
 	.flex-row-for-bg-positioning {
@@ -31,7 +53,7 @@
 	}
 
 	.flat-bg-wrapper {
-		width: 10px;
+		width: 0;
 		position: relative;
 		transform: skewY(8deg);
 		transform-origin: bottom left;
@@ -57,6 +79,22 @@
 		gap: 0.5rem;
 
 		@media screen and (width >= 640px) {
+			padding: 1rem 2rem;
+		}
+	}
+
+	.location {
+		padding: 0.75rem 1.5rem;
+		margin-top: auto;
+		margin-left: auto;
+		background: var(--bg);
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 1.5rem;
+
+		@media screen and (width >= 640px) {
+			gap: 2rem;
 			padding: 1rem 2rem;
 		}
 	}
