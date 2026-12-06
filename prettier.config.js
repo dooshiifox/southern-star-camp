@@ -51,7 +51,7 @@ const config = {
 	// Preferred with Git, is becoming the adopted default.
 	endOfLine: 'lf',
 
-	plugins: ['prettier-plugin-svelte', 'prettier-plugin-tailwindcss'],
+	plugins: ['prettier-plugin-svelte'],
 	overrides: [{ files: '*.svelte', options: { parser: 'svelte' } }],
 	tailwindStylesheet: './src/routes/layout.css'
 };

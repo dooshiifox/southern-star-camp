@@ -1,15 +1,76 @@
-/** CSS Reset */
-*, *::before, *::after {
-  box-sizing: border-box;
-}
+@import url("https://fonts.googleapis.com/css2?family=Candal&family=Mukta+Vaani:wght@200;300;400;500;600;700;800&display=swap");
+@import url("./reset.css");
 
 * {
 	--bg: #00071b;
-	--bg-highlight: #1a2535;
-	--primary: yellow;
-	--accent: orange;
+	--bg-highlight: #081220;
+	/* --primary: #d5c24c; */
+	--primary: #d9cd73;
+	--accent: #f9b045;
+	--text: #d5e2ec;
 }
 
-body {
-	margin: 0
+p,
+.text-body {
+	font-family: "Mukta Vaani", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	font-size: 1rem;
+	line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.text-heading {
+	font-family: "Candal", system-ui;
+	font-weight: 400;
+	font-style: normal;
+}
+
+h2 {
+	font-size: 1.75rem;
+	line-height: 1.2;
+}
+
+.text-lg {
+	font-size: 30px;
+	line-height: 1.2;
+}
+
+.text-center {
+	text-align: center;
+}
+
+.text-bg {
+	color: var(--bg);
+}
+.text-primary {
+	color: var(--primary);
+}
+.text-accent {
+	color: var(--accent);
+}
+.text-text {
+	color: var(--text);
+}
+
+.text-right {
+	text-align: right;
+}
+
+@media screen and (width >= 640px) {
+	p,
+	.text-body {
+		font-size: 1.5rem;
+		line-height: 1.25;
+	}
+
+	h2 {
+		font-size: 2.5rem;
+		line-height: 1.2;
+	}
 }
