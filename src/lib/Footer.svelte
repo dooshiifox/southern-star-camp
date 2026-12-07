@@ -54,7 +54,7 @@
 			class="link subtle-link"
 		>
 			<PawIcon class="text-xs" />
-			<span>Developed by @dooshii</span>
+			<span>Developed by kit fox</span>
 		</a>
 	</div>
 </footer>
