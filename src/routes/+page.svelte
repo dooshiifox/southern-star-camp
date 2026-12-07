@@ -10,7 +10,7 @@
 	<h3>What are we?</h3>
 	<div>
 		<enhanced:img
-			src="../../static/down-the-road.jpg"
+			src="/static/down-the-road.jpg"
 			alt="A view down a street of Waimate. At the end is a large silo with a painting covering it."
 			class="picture-book"
 		/>
@@ -34,7 +34,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="../../static/bush-stream.JPG"
+					src="/static/bush-stream.jpg"
 					alt="A stream runs down the center of the image. It is surrounded by bush at daylight."
 				/>
 
@@ -53,7 +53,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="../../static/plane-and-music.JPG"
+					src="/static/plane-and-music.jpg"
 					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
 				/>
 
@@ -72,7 +72,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="../../static/party.JPG"
+					src="/static/party.jpg"
 					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
 				/>
 
@@ -95,7 +95,7 @@
 		<h3>Waimate</h3>
 		<div>
 			<enhanced:img
-				src="../../static/clocktower.jpg"
+				src="/static/clocktower.jpg"
 				alt="A view of the Waimate clocktower on a sunny day. Red flowers grow in a bush in the foreground. The main road is on the right."
 				class="picture-book"
 			/>
@@ -118,7 +118,7 @@
 
 		<div class="float-left angle-rotate subsection">
 			<enhanced:img
-				src="../../static/intercity.jpg"
+				src="/static/intercity.jpg"
 				alt="A bus"
 				class="picture-book picture-book-rotate"
 			/>
@@ -151,7 +151,7 @@
 				hanging in view!
 			</p>
 			<enhanced:img
-				src="../../static/bunks.jpg"
+				src="/static/bunks.jpg"
 				alt="A small room. On each side of the room are 2 bunk beds, for a total of 8 beds."
 				class="picture-book"
 			/>

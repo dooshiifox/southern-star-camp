@@ -13,7 +13,7 @@
 	<h4>July 2026</h4>
 	<p>
 		An invite-only test run of the big camp for just a few of the Ōtepoti furs,
-		hosted at Will Park.
+		hosted at Atwill Park.
 	</p>
 </section>
 
