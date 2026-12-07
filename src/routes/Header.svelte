@@ -65,7 +65,11 @@
 		top: -10000px;
 		left: -1000dvw;
 		right: -1000dvw;
-		bottom: 1rem;
+		bottom: 0;
+
+		@media screen and (width >= 640px) {
+			bottom: 1rem;
+		}
 	}
 
 	.content {

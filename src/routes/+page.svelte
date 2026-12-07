@@ -1,6 +1,7 @@
 <script lang="ts">
 	import Signup from "../lib/Signup.svelte";
 	import Header from "./Header.svelte";
+	import History from "./History.svelte";
 </script>
 
 <Header />
@@ -194,14 +195,7 @@
 	<Signup />
 </section>
 
-<section class="history text-text text-body">
-	<h3>November 2026</h3>
-	<p>
-		The last event, Southern Star Summer Camp, was held in November between
-		Friday 20th and Monday 23rd. The ticket price was $190 + $10 deposit.
-	</p>
-	<a href="/gallery/2026/nov">Nov 2026 Gallery</a>
-</section>
+<History />
 
 <style>
 	.typical-section :global {
