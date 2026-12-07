@@ -9,6 +9,7 @@
 	--accent: #f9b045;
 	--text: #d5e2ec;
 	--text-subtle: #95a2ab;
+	--green: #062708;
 }
 
 body {
@@ -116,4 +117,9 @@ a.subtle-link:hover {
 }
 .text-right {
 	text-align: right;
+}
+
+img {
+	width: 100%;
+	height: auto;
 }

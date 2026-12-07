@@ -24,6 +24,69 @@
 	</div>
 </section>
 
+<section class="whats-on-offer">
+	<h3 class="text-xl">What do we have to offer?</h3>
+
+	<div class="cards">
+		<div class="card">
+			<div>
+				<enhanced:img
+					src="../../static/bush-stream.JPG"
+					alt="A stream runs down the center of the image. It is surrounded by bush at daylight."
+				/>
+
+				<div>
+					<h4 class="text-md">Escape into Nature</h4>
+					<p>With various tramping and bush walks nearby</p>
+				</div>
+			</div>
+			<p>
+				There’s no shortage of ways to stretch your legs - from native bush
+				walks and hill climbs with big views, to short and easy trails across
+				open farmland. Even the campsite has enjoyable bush to explore!
+			</p>
+		</div>
+
+		<div class="card">
+			<div>
+				<enhanced:img
+					src="../../static/plane-and-music.JPG"
+					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
+				/>
+
+				<div>
+					<h4 class="text-md">Get Creative</h4>
+					<p>Enjoy a range of crafts and activities</p>
+				</div>
+			</div>
+			<p>
+				Music and zines! Digital and physical art! Bracelets and cardboard
+				masks! Drones and remote-controlled planes? Bring your craft to camp,
+				partake in something we set up, or just watch and make friends.
+			</p>
+		</div>
+
+		<div class="card">
+			<div>
+				<enhanced:img
+					src="../../static/party.JPG"
+					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
+				/>
+
+				<div>
+					<h4 class="text-md">Have Fun</h4>
+					<p>Enjoy yourself with events and games</p>
+				</div>
+			</div>
+			<p>
+				During the last Summer camp we had a dance party with live DJing, a
+				swimming pool trip, a dealers den, and a bonfire. We also had a lot of
+				board games to play and large open fields on camp grounds to play on.
+			</p>
+		</div>
+	</div>
+</section>
+
 <style>
 	.what-are-we :global {
 		max-width: 60rem;
@@ -34,7 +97,6 @@
 		text-align: justify;
 
 		> h3 {
-			grid-area: header;
 			margin-bottom: 1rem;
 		}
 		> div {
@@ -91,10 +153,72 @@
 				right: -1px;
 				transform: rotate(180deg);
 			}
+		}
+	}
 
-			img {
-				width: 100%;
-				height: auto;
+	.whats-on-offer {
+		background: var(--primary);
+		color: var(--bg);
+		padding-block: 2rem;
+
+		h3 {
+			text-align: center;
+		}
+
+		.cards {
+			display: flex;
+			flex-direction: row;
+			flex-wrap: wrap;
+			justify-content: center;
+			padding-top: 2rem;
+			padding-inline: 1rem;
+			gap: 2rem;
+
+			.card {
+				max-width: 36rem;
+				@media screen and (width >= 64rem) {
+					max-width: 24rem;
+				}
+
+				background: var(--green);
+				color: var(--text);
+
+				> div :global {
+					position: relative;
+					height: 20rem;
+					isolation: isolate;
+					overflow: clip;
+					display: flex;
+					flex-direction: column;
+					justify-content: end;
+
+					> picture,
+					> img {
+						position: absolute;
+						inset: 0;
+						object-fit: cover;
+						width: 100%;
+						height: 100%;
+						z-index: -1;
+					}
+
+					> div {
+						padding: 0.75rem 1.5rem;
+						background-color: color-mix(
+							in oklab,
+							var(--green) 80%,
+							transparent
+						);
+						backdrop-filter: blur(0.125rem) contrast(125%);
+						color: var(--text);
+						h4 {
+							margin-bottom: 0.25rem;
+						}
+					}
+				}
+				> p {
+					padding: 1rem 1.5rem;
+				}
 			}
 		}
 	}
