@@ -10,6 +10,23 @@
 	<title>Southern Star Camp</title>
 </svelte:head>
 
-{@render children()}
+<div class="root">
+	<div>{@render children()}</div>
 
-<Footer />
+	<Footer />
+</div>
+
+<style>
+	.root {
+		display: flex;
+		flex-direction: column;
+		overflow: hidden;
+		min-height: 100dvh;
+
+		div {
+			flex-grow: 1;
+			display: flex;
+			flex-direction: column;
+		}
+	}
+</style>
