@@ -8,6 +8,7 @@
 	--primary: #d9cd73;
 	--accent: #f9b045;
 	--text: #d5e2ec;
+	--text-subtle: #95a2ab;
 }
 
 body {
@@ -35,13 +36,6 @@ h6,
 }
 
 /* TEXT SIZE */
-.text-sm {
-	font-size: 0.875rem;
-	line-height: 1.4;
-	@media screen and (width >= 640px) {
-		font-size: 1.25rem;
-	}
-}
 p,
 .text-body,
 .text-md {
@@ -71,8 +65,35 @@ h2,
 		line-height: 1.2;
 	}
 }
+.text-sm {
+	font-size: 0.875rem;
+	line-height: 1.4;
+	@media screen and (width >= 640px) {
+		font-size: 1.25rem;
+	}
+}
+.text-xs {
+	font-size: 0.75rem;
+	line-height: 1.5;
+	@media screen and (width >= 640px) {
+		font-size: 1rem;
+	}
+}
 
 /* TEXT COLORS */
+a {
+	color: var(--primary);
+}
+a:hover {
+	color: var(--accent);
+}
+a.subtle-link {
+	color: var(--text-subtle);
+}
+a.subtle-link:hover {
+	color: var(--primary);
+}
+
 .text-bg {
 	color: var(--bg);
 }
@@ -85,12 +106,8 @@ h2,
 .text-text {
 	color: var(--text);
 }
-
-a {
-	color: var(--primary);
-}
-a:hover {
-	color: var(--accent);
+.text-subtle {
+	color: var(--text-subtle);
 }
 
 /* TEXT ALIGNMENT */
