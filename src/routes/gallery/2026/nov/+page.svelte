@@ -81,7 +81,7 @@
 </script>
 
 <div class="header">
-	<div class="width">
+	<div>
 		<h1 class="text-primary text-md">
 			<a href={resolve("/")}>Southern Star Camp</a>
 		</h1>
@@ -93,7 +93,7 @@
 	</div>
 </div>
 
-<div class="gallery width">
+<div class="gallery">
 	{#each FILES as file (file.file)}
 		{#if file.file in IMAGE_MODULES_FILENAME}
 			<div>
@@ -116,15 +116,21 @@
 		p {
 			margin-top: 1rem;
 		}
-	}
 
-	.width {
-		width: 100%;
-		max-width: 96rem;
-		margin-inline: auto;
+		@media screen and (width >= 1024px) {
+			div {
+				width: 100%;
+				max-width: 64rem;
+				margin-inline: auto;
+				text-align: center;
+			}
+		}
 	}
 
 	.gallery {
+		width: 100%;
+		max-width: 96rem;
+		margin-inline: auto;
 		display: flex;
 		flex-wrap: wrap;
 		padding: 2rem 1rem;

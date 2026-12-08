@@ -3,6 +3,12 @@
 </script>
 
 <div class="header">
+	<enhanced:img
+		src="/static/white-horse-lookout.jpg?w=640;1080;1536;1920;2560;4096"
+		alt="A group of approximately 25 people are standing in a lookout on top of a hill. In the background stretch the plains of Waimate."
+		sizes="(max-width: 640px) 640px, (max-width: 1080px) 1080px, (max-width: 1536px) 1536px, (max-width: 1920px) 1920px, (max-width: 2560px) 2560px, 4096px"
+	/>
+
 	<div class="flex-row-for-bg-positioning">
 		<div class="flat-bg-wrapper">
 			<div class="flat-bg"></div>
@@ -35,10 +41,20 @@
 	.header {
 		height: 100vh;
 		width: 100vw;
-		background-image: url("/white-horse-lookout.jpg");
-		background-size: cover;
-		background-position: 30% 50%;
+		position: relative;
 		overflow: clip;
+		isolation: isolate;
+
+		picture,
+		picture > img {
+			position: absolute;
+			inset: 0;
+			object-fit: cover;
+			object-position: 30% 50%;
+			z-index: -1;
+			width: 100%;
+			height: 100%;
+		}
 
 		display: flex;
 		flex-direction: column;

@@ -34,7 +34,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="/static/bush-stream.jpg"
+					src="/static/bush-stream.jpg?w=360;640;1080"
 					alt="A stream runs down the center of the image. It is surrounded by bush at daylight."
 				/>
 
@@ -53,7 +53,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="/static/plane-and-music.jpg"
+					src="/static/plane-and-music.jpg?w=360;640;1080"
 					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
 				/>
 
@@ -72,7 +72,7 @@
 		<div class="card">
 			<div>
 				<enhanced:img
-					src="/static/party.jpg"
+					src="/static/party.jpg?w=360;640;1080"
 					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
 				/>
 
@@ -294,13 +294,13 @@
 					flex-direction: column;
 					justify-content: end;
 
-					> picture,
-					> img {
+					img {
 						position: absolute;
 						inset: 0;
 						object-fit: cover;
 						width: 100%;
 						height: 100%;
+						max-width: unset;
 						z-index: -1;
 					}
 
