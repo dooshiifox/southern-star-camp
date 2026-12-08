@@ -185,7 +185,8 @@
 				This is a catered event! Breakfast, lunch, and dinner will be prepared
 				and provided on-site. This is reflected in the ticket price. You should
 				probably bring your own snacks too, just in case you get a little
-				peckish outside food time!
+				peckish outside food time! Oh, and dietary requirements will be met if
+				you specify on the signup form, at no extra cost!
 			</p>
 		</div>
 	</section>

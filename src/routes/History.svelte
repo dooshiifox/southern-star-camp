@@ -1,10 +1,14 @@
+<script lang="ts">
+	import { resolve } from "$app/paths";
+</script>
+
 <section class="text-body">
 	<h3>Past Events</h3>
 
 	<div>
 		<enhanced:img
-			src="/static/summer2026-assets/poster.jpg"
-			alt="A bus"
+			src="/static/gallery/summer2026/poster.jpg"
+			alt="A poster. Four furries sit around a fire. One, a warthog, points to the sky where a paw constellation and the southern cross can be seen."
 			class="picture-book picture-book-rotate"
 		/>
 		<h4>November 2026</h4>
@@ -14,7 +18,9 @@
 			Star camp, as well as the first hosted at Gunns Bush. The ticket price was
 			$190 + $10 deposit.
 		</p>
-		<p class="gallery"><a href="/gallery/2026/nov">Nov 2026 Gallery</a></p>
+		<p class="gallery">
+			<a href={resolve("/gallery/2026/nov")}>Nov 2026 Gallery</a>
+		</p>
 	</div>
 
 	<hr />
@@ -22,7 +28,7 @@
 	<div>
 		<enhanced:img
 			src="/static/white-horse-jul-2026.jpg"
-			alt="A bus"
+			alt="A group of seven people overlook Waimate from the top of a hill."
 			class="picture-book white-horse-jul-2026"
 		/>
 		<h4>July 2026</h4>
