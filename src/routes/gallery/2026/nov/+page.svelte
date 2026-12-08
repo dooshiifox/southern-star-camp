@@ -1,9 +1,10 @@
 <script lang="ts">
 	import { resolve } from "$app/paths";
 	import type { Picture } from "@sveltejs/enhanced-img";
-	import { tick, type Snippet } from "svelte";
+	import { tick } from "svelte";
 	import LeftIcon from "~icons/feather/arrow-left";
 	import RightIcon from "~icons/feather/arrow-right";
+	import { FILES } from "./files";
 
 	const IMAGE_MODULES = import.meta.glob(
 		"/static/gallery/summer2026/*.{jpg,jpeg,png,webp}",
@@ -11,7 +12,7 @@
 			eager: true,
 			query: {
 				enhanced: true,
-				w: "200;400;640;1280;1920",
+				w: "400;1280;1920",
 			},
 		}
 	);
@@ -21,47 +22,6 @@
 			module,
 		])
 	) as Record<string, { default: Picture }>;
-
-	const FILES: ReadonlyArray<{
-		file: string;
-		alt: string;
-		caption: string | Snippet;
-	}> = [
-		{
-			file: "logo.png",
-			alt: 'Digital art. A starry background with a constellation of a paw in the center. Around it are the words "Southern Star Summer Camp"',
-			caption: "The wonderful logo drawn by @Razmus_star",
-		},
-		{
-			file: "poster.jpg",
-			alt: "Digital art. Four furries sit around a campfire. One, a warthog, points to the starry sky, where a constellation of a paw and the southern cross can be seen.",
-			caption:
-				"The poster for the Summer camp drawn by @Razmus_star. The horse is a reference to the Waimate White Horse",
-		},
-		{
-			file: "sticker-color.png",
-			alt: 'Digital art. A circular design. Around the outside are the the words "Southern Star Summer Camp". In the middle is a tree with a paw on it and "2026"',
-			caption:
-				"A sticker designed by @Razmus_star. Everyone attending camp got one!",
-		},
-		{
-			file: "badge-camper.png",
-			alt: 'A black and white badge. Swirling artwork covers the top two-thirds, while the bottom reads "Camper. Southern Star Summer Camp 2026"',
-			caption:
-				"The badge for all campers at the event. Everyone attending camp got one, but we weren't made to wear it.",
-		},
-		{
-			file: "badge-staff.png",
-			alt: 'A black and red badge. Swirling artwork covers the top two-thirds, while the bottom reads "Staff. Southern Star Summer Camp 2026"',
-			caption:
-				"The badge worn by all staff at the event. It was always easy to find someone who knew their stuff!",
-		},
-		{
-			file: "logo-large.png",
-			alt: "Digital art. A starry background with a constellation of a paw in the center.",
-			caption: "A taller version of the logo drawn by @Razmus_star",
-		},
-	];
 
 	// Warn about files that werent found
 	{
