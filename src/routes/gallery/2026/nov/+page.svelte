@@ -2,6 +2,8 @@
 	import { resolve } from "$app/paths";
 	import type { Picture } from "@sveltejs/enhanced-img";
 	import { tick, type Snippet } from "svelte";
+	import LeftIcon from "~icons/feather/arrow-left";
+	import RightIcon from "~icons/feather/arrow-right";
 
 	const IMAGE_MODULES = import.meta.glob(
 		"/static/gallery/summer2026/*.{jpg,jpeg,png,webp}",
@@ -81,6 +83,12 @@
 
 	let dialog: HTMLDialogElement;
 	let image_index = $state(0);
+
+	function set_image_index(to: number) {
+		const len = FILES.length;
+		// euler mod
+		image_index = ((to % len) + len) % len;
+	}
 </script>
 
 <dialog
@@ -93,6 +101,23 @@
 	}}
 >
 	{let img = $derived(FILES[image_index])}
+	<button
+		class="left-action"
+		aria-label="Previous image"
+		type="button"
+		onclick={() => set_image_index(image_index - 1)}
+	>
+		<LeftIcon class="text-sm" />
+	</button>
+	<button
+		class="right-action"
+		aria-label="Next image"
+		type="button"
+		onclick={() => set_image_index(image_index + 1)}
+	>
+		<RightIcon class="text-sm" />
+	</button>
+
 	<div class="dialog-img">
 		<div class="picture">
 			<enhanced:img
@@ -157,39 +182,75 @@
 		background: transparent;
 		border: 0;
 		padding: 0;
+		position: relative;
+		/* https://css-tricks.com/prevent-a-page-from-scrolling-while-a-dialog-is-open/ */
+		overscroll-behavior: contain;
+		overflow: hidden;
 
 		&::backdrop {
-			background: rgba(0, 0, 0, 0.5);
+			background: rgba(0, 0, 0, 0.75);
+			backdrop-filter: blur(0.25rem);
 		}
-	}
 
-	.dialog-img {
-		display: flex;
-		flex-direction: column;
-		height: calc(100dvh - 4rem);
-		max-width: calc(100dvw - 4rem);
-		max-height: calc(100dvh - 4rem);
-		overflow: hidden;
-		.picture {
-			align-self: center;
-			flex: 0 1 auto;
-			overflow: hidden;
-			height: auto;
-			width: unset;
-			max-width: unset;
-			picture,
-			img {
-				height: 100%;
-				width: unset;
-				max-width: unset;
-				max-height: 100%;
-				object-fit: contain;
+		.left-action,
+		.right-action {
+			position: absolute;
+			top: 50%;
+			transform: translateY(-50%);
+			width: 3rem;
+			height: 3rem;
+			display: grid;
+			place-items: center;
+			background: var(--bg);
+			border: 2px solid var(--bg-highlight);
+			border-radius: 2px;
+			color: var(--text);
+			cursor: pointer;
+			&:hover {
+				border-color: var(--primary);
+				background: var(--primary);
+				color: var(--bg);
 			}
 		}
-		.text {
-			flex: 0 0 auto;
-			background-color: var(--bg-highlight);
-			padding: 1rem 2rem;
+		.left-action {
+			left: 1rem;
+		}
+		.right-action {
+			right: 1rem;
+		}
+
+		.dialog-img {
+			display: flex;
+			flex-direction: column;
+			height: calc(100dvh - 6rem);
+			max-width: calc(100dvw - 6rem);
+			max-height: calc(100dvh - 6rem);
+			overflow: hidden;
+			pointer-events: none;
+			* {
+				pointer-events: auto;
+			}
+			.picture {
+				align-self: center;
+				flex: 0 1 auto;
+				overflow: hidden;
+				height: auto;
+				width: unset;
+				max-width: calc(100% - 5rem);
+				picture,
+				img {
+					height: 100%;
+					width: unset;
+					max-width: unset;
+					max-height: 100%;
+					object-fit: contain;
+				}
+			}
+			.text {
+				flex: 0 0 auto;
+				background-color: var(--bg-highlight);
+				padding: 1rem 2rem;
+			}
 		}
 	}
 
