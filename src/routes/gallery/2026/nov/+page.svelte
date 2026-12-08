@@ -170,6 +170,7 @@
 		.dialog-img {
 			display: flex;
 			flex-direction: column;
+			align-items: center;
 			gap: 1rem;
 			height: calc(100dvh - 6rem);
 			max-width: calc(100dvw - 6rem);
@@ -206,8 +207,7 @@
 				right: 1rem;
 			}
 			.picture :global {
-				align-self: center;
-				flex: 0 1 auto;
+				flex: 1 1 auto;
 				overflow: hidden;
 				height: auto;
 				width: unset;
@@ -215,7 +215,7 @@
 				picture,
 				img {
 					height: 100%;
-					width: unset;
+					width: 100%;
 					max-width: unset;
 					max-height: 100%;
 					object-fit: contain;
