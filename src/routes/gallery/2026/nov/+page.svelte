@@ -89,7 +89,23 @@
 		// euler mod
 		image_index = ((to % len) + len) % len;
 	}
+
+	function onkeydown(e: KeyboardEvent) {
+		if (!dialog.open) {
+			return;
+		}
+		if (e.key === "ArrowLeft") {
+			set_image_index(image_index - 1);
+			e.preventDefault();
+		}
+		if (e.key === "ArrowRight") {
+			set_image_index(image_index + 1);
+			e.preventDefault();
+		}
+	}
 </script>
+
+<svelte:window {onkeydown} />
 
 <dialog
 	id="gallery-dialog"
@@ -201,13 +217,12 @@
 			height: 3rem;
 			display: grid;
 			place-items: center;
-			background: var(--bg);
-			border: 2px solid var(--bg-highlight);
+			background: var(--bg-highlight);
+			border: none;
 			border-radius: 2px;
 			color: var(--text);
 			cursor: pointer;
 			&:hover {
-				border-color: var(--primary);
 				background: var(--primary);
 				color: var(--bg);
 			}
@@ -222,6 +237,7 @@
 		.dialog-img {
 			display: flex;
 			flex-direction: column;
+			gap: 1rem;
 			height: calc(100dvh - 6rem);
 			max-width: calc(100dvw - 6rem);
 			max-height: calc(100dvh - 6rem);
@@ -230,7 +246,7 @@
 			* {
 				pointer-events: auto;
 			}
-			.picture {
+			.picture :global {
 				align-self: center;
 				flex: 0 1 auto;
 				overflow: hidden;
@@ -250,6 +266,7 @@
 				flex: 0 0 auto;
 				background-color: var(--bg-highlight);
 				padding: 1rem 2rem;
+				border-radius: 2px;
 			}
 		}
 	}
@@ -308,6 +325,10 @@
 					width: auto;
 					max-width: unset;
 				}
+			}
+
+			&:hover {
+				transform: scale(1.02);
 			}
 		}
 	}
