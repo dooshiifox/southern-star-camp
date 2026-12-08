@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from "$app/paths";
 	import type { Picture } from "@sveltejs/enhanced-img";
-	import type { Snippet } from "svelte";
+	import { tick, type Snippet } from "svelte";
 
 	const IMAGE_MODULES = import.meta.glob(
 		"/static/gallery/summer2026/*.{jpg,jpeg,png,webp}",
@@ -78,7 +78,42 @@
 			);
 		}
 	}
+
+	let dialog: HTMLDialogElement;
+	let image_index = $state(0);
 </script>
+
+<dialog
+	id="gallery-dialog"
+	bind:this={dialog}
+	onmousedown={function (e) {
+		if (e.target == dialog) {
+			dialog.close();
+		}
+	}}
+>
+	{let img = $derived(FILES[image_index])}
+	<div class="dialog-img">
+		<div class="picture">
+			<enhanced:img
+				src={IMAGE_MODULES_FILENAME[img.file].default}
+				alt={img.alt}
+				loading="lazy"
+			/>
+		</div>
+		<div class="text text-text">
+			{#if img.caption === ""}
+				<!-- intentionally render nothing -->
+			{:else if typeof img.caption === "string"}
+				<p>
+					{img.caption}
+				</p>
+			{:else}
+				{@render img.caption()}
+			{/if}
+		</div>
+	</div>
+</dialog>
 
 <div class="header">
 	<div>
@@ -94,22 +129,70 @@
 </div>
 
 <div class="gallery">
-	{#each FILES as file (file.file)}
+	{#each FILES as file, i (file.file)}
 		{#if file.file in IMAGE_MODULES_FILENAME}
-			<div>
+			<button
+				onclick={() => {
+					image_index = i;
+					tick().then(() => {
+						dialog.showModal();
+					});
+				}}
+				aria-label="Open image"
+				type="button"
+			>
 				<enhanced:img
 					src={IMAGE_MODULES_FILENAME[file.file].default}
 					alt={file.alt}
 					sizes="400px"
 					loading="lazy"
-					class={[/* "picture-book", i % 2 == 0 && "picture-book-rotate" */]}
 				/>
-			</div>
+			</button>
 		{/if}
 	{/each}
 </div>
 
 <style>
+	dialog {
+		background: transparent;
+		border: 0;
+		padding: 0;
+
+		&::backdrop {
+			background: rgba(0, 0, 0, 0.5);
+		}
+	}
+
+	.dialog-img {
+		display: flex;
+		flex-direction: column;
+		height: calc(100dvh - 4rem);
+		max-width: calc(100dvw - 4rem);
+		max-height: calc(100dvh - 4rem);
+		overflow: hidden;
+		.picture {
+			align-self: center;
+			flex: 0 1 auto;
+			overflow: hidden;
+			height: auto;
+			width: unset;
+			max-width: unset;
+			picture,
+			img {
+				height: 100%;
+				width: unset;
+				max-width: unset;
+				max-height: 100%;
+				object-fit: contain;
+			}
+		}
+		.text {
+			flex: 0 0 auto;
+			background-color: var(--bg-highlight);
+			padding: 1rem 2rem;
+		}
+	}
+
 	.header {
 		padding: 3rem 6rem 4rem;
 		background: var(--bg-highlight);
@@ -143,10 +226,16 @@
 			padding: 2rem 4rem;
 		}
 
-		div :global {
+		button :global {
 			background: var(--bg-highlight);
 			padding: 2px;
 			border-radius: 2px;
+			display: block;
+			color: inherit;
+			text-align: left;
+			border: none;
+			cursor: pointer;
+
 			picture {
 				max-height: 16rem;
 				width: auto;
