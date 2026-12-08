@@ -4,7 +4,7 @@
 	import { tick } from "svelte";
 	import LeftIcon from "~icons/feather/arrow-left";
 	import RightIcon from "~icons/feather/arrow-right";
-	import { FILES } from "./files";
+	import { FILES } from "./Files.svelte";
 
 	const IMAGE_MODULES = import.meta.glob(
 		"/static/gallery/summer2026/*.{jpg,jpeg,png,webp}",
@@ -77,24 +77,24 @@
 	}}
 >
 	{let img = $derived(FILES[image_index])}
-	<button
-		class="left-action"
-		aria-label="Previous image"
-		type="button"
-		onclick={() => set_image_index(image_index - 1)}
-	>
-		<LeftIcon class="text-sm" />
-	</button>
-	<button
-		class="right-action"
-		aria-label="Next image"
-		type="button"
-		onclick={() => set_image_index(image_index + 1)}
-	>
-		<RightIcon class="text-sm" />
-	</button>
-
 	<div class="dialog-img">
+		<button
+			class="left-action"
+			aria-label="Previous image"
+			type="button"
+			onclick={() => set_image_index(image_index - 1)}
+		>
+			<LeftIcon class="text-sm" />
+		</button>
+		<button
+			class="right-action"
+			aria-label="Next image"
+			type="button"
+			onclick={() => set_image_index(image_index + 1)}
+		>
+			<RightIcon class="text-sm" />
+		</button>
+
 		<div class="picture">
 			<enhanced:img
 				src={IMAGE_MODULES_FILENAME[img.file].default}
@@ -158,7 +158,6 @@
 		background: transparent;
 		border: 0;
 		padding: 0;
-		position: relative;
 		/* https://css-tricks.com/prevent-a-page-from-scrolling-while-a-dialog-is-open/ */
 		overscroll-behavior: contain;
 		overflow: hidden;
@@ -166,32 +165,6 @@
 		&::backdrop {
 			background: rgba(0, 0, 0, 0.75);
 			backdrop-filter: blur(0.25rem);
-		}
-
-		.left-action,
-		.right-action {
-			position: absolute;
-			top: 50%;
-			transform: translateY(-50%);
-			width: 3rem;
-			height: 3rem;
-			display: grid;
-			place-items: center;
-			background: var(--bg-highlight);
-			border: none;
-			border-radius: 2px;
-			color: var(--text);
-			cursor: pointer;
-			&:hover {
-				background: var(--primary);
-				color: var(--bg);
-			}
-		}
-		.left-action {
-			left: 1rem;
-		}
-		.right-action {
-			right: 1rem;
 		}
 
 		.dialog-img {
@@ -203,8 +176,34 @@
 			max-height: calc(100dvh - 6rem);
 			overflow: hidden;
 			pointer-events: none;
+			position: relative;
 			* {
 				pointer-events: auto;
+			}
+			.left-action,
+			.right-action {
+				position: absolute;
+				top: 50%;
+				transform: translateY(-50%);
+				width: 3rem;
+				height: 3rem;
+				display: grid;
+				place-items: center;
+				background: var(--bg-highlight);
+				border: none;
+				border-radius: 2px;
+				color: var(--text);
+				cursor: pointer;
+				&:hover {
+					background: var(--primary);
+					color: var(--bg);
+				}
+			}
+			.left-action {
+				left: 1rem;
+			}
+			.right-action {
+				right: 1rem;
 			}
 			.picture :global {
 				align-self: center;
@@ -227,6 +226,7 @@
 				background-color: var(--bg-highlight);
 				padding: 1rem 2rem;
 				border-radius: 2px;
+				text-align: center;
 			}
 		}
 	}

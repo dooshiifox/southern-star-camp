@@ -73,7 +73,7 @@
 			<div>
 				<enhanced:img
 					src="/static/party.jpg?w=360;640;1080"
-					alt="A handmade remote-controlled plane and a guitar with a rainbow strap laying on the floor"
+					alt="Three people smiling at the camera during a party. Two people have beers. The person in the center has a fursuit head and paws on, while the one on the right has a black fox mask on."
 				/>
 
 				<div>
