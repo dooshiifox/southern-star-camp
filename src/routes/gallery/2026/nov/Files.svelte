@@ -11,36 +11,36 @@
 		caption: string | Snippet;
 	}> = [
 		{
-			file: "logo.png",
+			file: "asset-logo.png",
 			alt: 'Digital art. A starry background with a constellation of a paw in the center. Around it are the words "Southern Star Summer Camp"',
 			caption: "The wonderful logo drawn by @Razmus_star",
 		},
 		{
-			file: "poster.jpg",
+			file: "asset-poster.jpg",
 			alt: "Digital art. Four furries sit around a campfire. One, a warthog, points to the starry sky, where a constellation of a paw and the southern cross can be seen.",
 			caption:
 				"The poster for the Summer camp drawn by @Razmus_star. The horse is a reference to the Waimate White Horse",
 		},
 		{
-			file: "sticker-color.png",
+			file: "asset-sticker-color.png",
 			alt: 'Digital art. A circular design. Around the outside are the the words "Southern Star Summer Camp". In the middle is a tree with a paw on it and "2026"',
 			caption:
 				"A sticker designed by @Razmus_star. Everyone attending camp got one!",
 		},
 		{
-			file: "badge-camper.png",
+			file: "asset-badge-camper.png",
 			alt: 'A black and white badge. Swirling artwork covers the top two-thirds, while the bottom reads "Camper. Southern Star Summer Camp 2026"',
 			caption:
 				"The badge for all campers at the event. Everyone attending camp got one, but we weren't made to wear it.",
 		},
 		{
-			file: "badge-staff.png",
+			file: "asset-badge-staff.png",
 			alt: 'A black and red badge. Swirling artwork covers the top two-thirds, while the bottom reads "Staff. Southern Star Summer Camp 2026"',
 			caption:
 				"The badge worn by all staff at the event. It was always easy to find someone who knew their stuff!",
 		},
 		{
-			file: "logo-large.png",
+			file: "asset-logo-large.png",
 			alt: "Digital art. A starry background with a constellation of a paw in the center.",
 			caption: "A taller version of the logo drawn by @Razmus_star",
 		},
@@ -254,7 +254,7 @@
 		{
 			file: "sat-0280.jpg",
 			alt: "Someone DJs on a laptop and electronic record player. Two speakers surround them and lights illuminate them.",
-			caption: "Can you believe the legend kept this up for two hours?!",
+			caption: dj,
 		},
 		{
 			file: "sat-0285.jpg",
@@ -460,6 +460,66 @@
 			alt: "About 15 people sitting in a cafe looking at the camera.",
 			caption: "See you next year!",
 		},
+		// EXTENDED UNSORTED
+		{
+			file: "telegram_neuro-max_2026-11-23_00-45.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_campbell_2026-11-23_00-42.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_levi_2026-11-23_00-29.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_cinnabar_2026-11-23_00-28.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_lilac_2026-11-22_22-48.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_cinnabar_2026-11-22_12-17.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_hurd_2026-11-21_22-43.jpg",
+			alt: "",
+			caption: "",
+		},
+		{
+			file: "telegram_birch_2026-11-21_17-51.jpg",
+			alt: "",
+			caption: "Furries get hungry.",
+		},
+		{
+			file: "telegram_allotrope_2026-11-20_14-59.jpg",
+			alt: "",
+			caption: "",
+		},
+		{ file: "polaroid-4.jpg", alt: "", caption: "" },
+		{ file: "polaroid-9.jpg", alt: "", caption: "" },
+		{ file: "polaroid-bingus.jpg", alt: "", caption: "" },
+		{ file: "polaroid-g4.jpg", alt: "", caption: "" },
+		{ file: "polaroid-g9.jpg", alt: "", caption: "" },
+		{ file: "polaroid-h2.jpg", alt: "", caption: "" },
+		{ file: "polaroid-h3.jpg", alt: "", caption: "" },
+		{ file: "polaroid-levi boom.jpg", alt: "", caption: "" },
+		{ file: "polaroid-m1.jpg", alt: "", caption: "" },
+		{ file: "polaroid-m2.jpg", alt: "", caption: "" },
+		{ file: "polaroid-m4.jpg", alt: "", caption: "" },
+		{ file: "polaroid-m6.jpg", alt: "", caption: "" },
+		{ file: "polaroid-m8.jpg", alt: "", caption: "" },
+		{ file: "polaroid-s7.jpg", alt: "", caption: "" },
 	];
 </script>
 
@@ -509,6 +569,15 @@
 			"https://t.me/Razmus_Star",
 			"TG DMs"
 		)}) ({@render link("https://vgen.co/Scheme-and-Scamper", "VGen")})
+	</p>
+{/snippet}
+
+{#snippet dj()}
+	<p>
+		Can you believe the legend kept this up for two hours?! Hire them from their
+		{@render link("https://bsky.app/profile/antikythena.bsky.social", "Bsky")}
+		or their
+		{@render link("https://www.youtube.com/@antikythena", "YouTube")}
 	</p>
 {/snippet}
 

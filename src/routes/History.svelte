@@ -7,7 +7,7 @@
 
 	<div>
 		<enhanced:img
-			src="/static/gallery/summer2026/poster.jpg"
+			src="/static/gallery/summer2026/asset-poster.jpg"
 			alt="A poster. Four furries sit around a fire. One, a warthog, points to the sky where a paw constellation and the southern cross can be seen."
 			class="picture-book picture-book-rotate"
 		/>
