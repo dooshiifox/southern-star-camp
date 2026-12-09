@@ -222,6 +222,11 @@
 	{/each}
 </div>
 
+<p class="remove-notice text-subtle text-sm text-center">
+	If there are any more images you wish to see included, or if there is an image
+	you wish to be removed, please contact @dooshii on Telegram or Discord.
+</p>
+
 <style>
 	dialog {
 		background: transparent;
@@ -383,5 +388,11 @@
 				text-align: center;
 			}
 		}
+	}
+
+	.remove-notice {
+		max-width: 48rem;
+		margin-inline: auto;
+		padding: 2rem;
 	}
 </style>
