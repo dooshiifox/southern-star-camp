@@ -363,24 +363,103 @@
 			alt: "Two people standing on top of a hill. One has a long tail and their arm around the other. The other person is mock choking the first person, who reacts accordingly.",
 			caption: "One can only imagine next year will be fake boxing.",
 		},
-		{ file: "sun-horse-6446.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6460.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6464.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6467.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6470.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-0368.jpg", alt: "", caption: "" },
-		{ file: "sun-0371.jpg", alt: "", caption: "" },
-		{ file: "mon-0478.jpg", alt: "", caption: "" },
-		{ file: "mon-0488.jpg", alt: "", caption: "" },
-		{ file: "mon-0493.jpg", alt: "", caption: "" },
-		{ file: "mon-0500.jpg", alt: "", caption: "" },
-		{ file: "mon-0505.jpg", alt: "", caption: "" },
-		{ file: "mon-0508.jpg", alt: "", caption: "" },
-		{ file: "mon-0510.jpg", alt: "", caption: "" },
-		{ file: "mon-0516.jpg", alt: "", caption: "" },
-		{ file: "mon-0518.jpg", alt: "", caption: "" },
-		{ file: "mon-0524.jpg", alt: "", caption: "" },
-		{ file: "mon-0534.jpg", alt: "", caption: "" },
+		{
+			file: "sun-horse-6446.jpg",
+			alt: "Approximately a dozen people walk around a picnic table on the side of a hill. Behind them are short plants and tall pine trees.",
+			caption: "We had a picnic lunch.",
+		},
+		{
+			file: "sun-horse-6460.jpg",
+			alt: "Approximately 25 people stand in a lookout on the side of a hill waving at the camera. In the background are stretching plains.",
+			caption: "Everyone's here! (almost)",
+		},
+		{
+			file: "sun-horse-6464.jpg",
+			alt: "Approximately 25 people stand in a lookout on the side of a hill. They are far away from the camera. In the background are stretching plains.",
+			caption:
+				"A couple dozen furries certainly feels like a lot on camp. Less so in a shot like this!",
+		},
+		{
+			file: "sun-horse-6467.jpg",
+			alt: "Approximately 25 people stand in a lookout on the side of a hill. It is zoomed out slightly too far to make out any features. In the background are cloudy skies.",
+			caption:
+				"We should've taken this at night with the southern cross in the background.",
+		},
+		{
+			file: "sun-horse-6470.jpg",
+			alt: "Approximately 25 people stand in a lookout on the side of a hill. In the background are cloudy skies.",
+			caption: "Next year we hope you'll join us :3",
+		},
+		{
+			file: "sun-horse-0368.jpg",
+			alt: "Several people are exiting a lookout on the side of a hill. One person is waving at the camera.",
+			caption:
+				"Goodbye White Horse, hello pool that we didn't take pictures of!",
+		},
+		{
+			file: "sun-0371.jpg",
+			alt: "A group of people sit around a campfire at night.",
+			caption: "There was a much bigger bonfire with fireworks too.",
+		},
+		{
+			file: "mon-0478.jpg",
+			alt: 'A whiteboard with 50 photos on it. It reads "Photo Wall. Please feel free to use the cameras on the coffee table and put the photos up here."',
+			caption: "We had a film camera but only 50 pieces of film.",
+		},
+		{
+			file: "mon-0488.jpg",
+			alt: "A person in a dog hat with lanyards and badges covering their face.",
+			caption: "That is not a staff member or a German shephard.",
+		},
+		{
+			file: "mon-0493.jpg",
+			alt: "Someone uses a brush to sweep things out the side door.",
+			caption:
+				"While the staff cleaned the public areas, campers cleaned up their bunks. Except this photographer.",
+		},
+		{
+			file: "mon-0500.jpg",
+			alt: "An empty hall with all the chairs and tables packed away. People are chilling on couches.",
+			caption: "Packed up? Time to chill.",
+		},
+		{
+			file: "mon-0505.jpg",
+			alt: "A car boot is open and stuffed with various items.",
+			caption: "Time to say goodbye.",
+		},
+		{
+			file: "mon-0508.jpg",
+			alt: "A whiteboard. Multiple fursonas as well as other work cover the bottom half.",
+			caption:
+				"The final state of the photo board, with some cute final additions.",
+		},
+		{
+			file: "mon-0510.jpg",
+			alt: "People sitting down at a table in a cafe waiting for food.",
+			caption: "When's the food getting here?",
+		},
+		{
+			file: "mon-0516.jpg",
+			alt: 'A large brick building. Arched at the top are the words "Quinn\'s Arcade. 1906. Waimate".',
+			caption:
+				"Apparently this is a movie theatre now? Think they can seat 25?",
+		},
+		{
+			file: "mon-0518.jpg",
+			alt: "Multiple road signs cover the right side of the photo. The left is a building with a sign for Waimate Bakery.",
+			caption:
+				"What do you think the other patrons thought seeing 20 furries walking in?",
+		},
+		{
+			file: "mon-0534.jpg",
+			alt: "Someone sitting on a bench in the distance. They're playing dead.",
+			caption: "Someone's exhausted!",
+		},
+		{
+			file: "mon-0524.jpg",
+			alt: "About 15 people sitting in a cafe looking at the camera.",
+			caption: "See you next year!",
+		},
 	];
 </script>
 
