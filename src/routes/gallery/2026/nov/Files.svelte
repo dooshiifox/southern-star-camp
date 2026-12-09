@@ -1,6 +1,10 @@
 <script module lang="ts">
 	import type { Snippet } from "svelte";
 
+	// The captions and alt text has taken me probably 6 hours across 2 days.
+	// Good luck next year!
+	// Remember - We're furries. We care about everyone, including the
+	// visually-impaired. Don't skimp out on alt text.
 	export const FILES: ReadonlyArray<{
 		file: `${string}.${"jpg" | "jpeg" | "png" | "webp"}`;
 		alt: string;
@@ -307,16 +311,58 @@
 			alt: "A dirt road with grass on either side and a shallow stream running over it.",
 			caption: "The end of the trail! Some people skimmed rocks on the stream.",
 		},
-		{ file: "sun-horse-0334.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-0336.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-0338.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6411.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6415.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6419.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6423.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-0362.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6426.jpg", alt: "", caption: "" },
-		{ file: "sun-horse-6445.jpg", alt: "", caption: "" },
+		{
+			file: "sun-horse-0334.jpg",
+			alt: "A view of a small township on a large plain from high up. The ocean can just be seen in the distance.",
+			caption: "The view from the White Horse lookout over Waimate.",
+		},
+		{
+			file: "sun-horse-0336.jpg",
+			alt: "A large white horse made of tiles placed on the side of the hill.",
+			caption: white_horse,
+		},
+		{
+			file: "sun-horse-0338.jpg",
+			alt: "Multiple tall painted pillars surround a carved pou (Māori pillar)",
+			caption: pou_kura,
+		},
+		{
+			file: "sun-horse-6411.jpg",
+			alt: "A group of people in various amounts of partial fursuits. In the background is the Waimate township.",
+			caption: "Hello Waimate!",
+		},
+		{
+			file: "sun-horse-6415.jpg",
+			alt: "A group of people in various amounts of partial fursuits.",
+			caption: "Everyone in their partials!",
+		},
+		{
+			file: "sun-horse-6419.jpg",
+			alt: "Three people are talking. Two have fursuit heads on, while one has ears and a tail. Someone offscreen is handing their paws to someone.",
+			caption:
+				"It was shockingly warm, especially after the walk earlier. Props to everyone with their heads on!",
+		},
+		{
+			file: "sun-horse-6423.jpg",
+			alt: "A person in a red dragon fursuit head, paws, and tail looks across the screen.",
+			caption:
+				"I was really tempted to edit this to have fire coming out their nose.",
+		},
+		{
+			file: "sun-horse-0362.jpg",
+			alt: "Multiple people are standing around looking towards the right of the screen. The person in the foreground has a black fox mask on, while someone in the background is in a partial suit.",
+			caption: "And you'll never know what they were looking at. Ha ha!",
+		},
+		{
+			file: "sun-horse-6426.jpg",
+			alt: "Seven individuals look at the camera. Two have an animal mask over their face, two have ears on, one has paws on, and another has a tail.",
+			caption: "The first therian meetup in Te Waipounamu (the South Island)!",
+		},
+		{
+			file: "sun-horse-6445.jpg",
+			alt: "Two people standing on top of a hill. One has a long tail and their arm around the other. The other person is mock choking the first person, who reacts accordingly.",
+			caption: "One can only imagine next year will be fake boxing.",
+		},
 		{ file: "sun-horse-6446.jpg", alt: "", caption: "" },
 		{ file: "sun-horse-6460.jpg", alt: "", caption: "" },
 		{ file: "sun-horse-6464.jpg", alt: "", caption: "" },
@@ -350,7 +396,7 @@
 		The Waimate Meeting Place.
 		{@render link(
 			"https://www.waimate2gether.co.nz/meeting-place",
-			"Visit this website for more info."
+			"Visit the Waimate2gether website for more info."
 		)}
 	</p>
 {/snippet}
@@ -360,7 +406,7 @@
 		The Waimate silo art!
 		{@render link(
 			"https://www.waimate.org.nz/silo-art",
-			"Visit this website for more info."
+			"Visit the Waimate website for more info."
 		)}
 	</p>
 {/snippet}
@@ -384,5 +430,25 @@
 			"https://t.me/Razmus_Star",
 			"TG DMs"
 		)}) ({@render link("https://vgen.co/Scheme-and-Scamper", "VGen")})
+	</p>
+{/snippet}
+
+{#snippet white_horse()}
+	<p>
+		The Waimate White Horse monument.
+		{@render link(
+			"https://www.waimate.org.nz/explore-all/the-white-horse",
+			"Visit the Waimate website for more info."
+		)}
+	</p>
+{/snippet}
+
+{#snippet pou_kura()}
+	<p>
+		Pou kura (school poles) surrounding a pou from the Waihao Marae.
+		{@render link(
+			"https://www.waimate2gether.co.nz/pou-kura-landing-page",
+			"Visit the Waimate2gether website for more info."
+		)}
 	</p>
 {/snippet}
