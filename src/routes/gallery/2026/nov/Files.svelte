@@ -132,26 +132,106 @@
 			alt: "A nighttime shot of part of the camp building. It's hard to see much.",
 			caption: "Goodnight camp!",
 		},
-		{ file: "sat-0148.jpg", alt: "", caption: "" },
-		{ file: "sat-0153.jpg", alt: "", caption: "" },
-		{ file: "sat-0161.jpg", alt: "", caption: "" },
-		{ file: "sat-0169.jpg", alt: "", caption: "" },
-		{ file: "sat-0172.jpg", alt: "", caption: "" },
-		{ file: "sat-0173.jpg", alt: "", caption: "" },
-		{ file: "sat-0177.jpg", alt: "", caption: "" },
-		{ file: "sat-0186.jpg", alt: "", caption: "" },
-		{ file: "sat-0187.jpg", alt: "", caption: "" },
-		{ file: "sat-0191.jpg", alt: "", caption: "" },
-		{ file: "sat-0195.jpg", alt: "", caption: "" },
-		{ file: "sat-0196.jpg", alt: "", caption: "" },
-		{ file: "sat-0205.jpg", alt: "", caption: "" },
-		{ file: "sat-0212.jpg", alt: "", caption: "" },
-		{ file: "sat-0213.jpg", alt: "", caption: "" },
-		{ file: "sat-0214.jpg", alt: "", caption: "" },
-		{ file: "sat-0220.jpg", alt: "", caption: "" },
-		{ file: "sat-0222.jpg", alt: "", caption: "" },
-		{ file: "sat-0246.jpg", alt: "", caption: "" },
-		{ file: "sat-0248.jpg", alt: "", caption: "" },
+		{
+			file: "sat-0148.jpg",
+			alt: "A person cleaning in a kitchen.",
+			caption: "Thank you to our wonderful chefs!",
+		},
+		{
+			file: "sat-0153.jpg",
+			alt: "A person standing with their tongue out. In one hand they hold a box of Rice Pops, and in the other they make a peace sign.",
+			caption: "Breakfast time!!!",
+		},
+		{
+			file: "sat-0161.jpg",
+			alt: "A trio of people look over a table of items at a farmer's market.",
+			caption: "Anything look good at the Saturday farmer's market?",
+		},
+		{
+			file: "sat-0169.jpg",
+			alt: "A group of people stand over a table with at least a hundred DVDs on it.",
+			caption: "The endless movie night.",
+		},
+		{
+			file: "sat-0172.jpg",
+			alt: "A red wooden shack with Māori carvings engraved into it.",
+			caption: whare,
+		},
+		{
+			file: "sat-0173.jpg",
+			alt: "A road on an overcast day. In the background is a silo with a large painting on it.",
+			caption: silo_art,
+		},
+		{
+			file: "sat-0177.jpg",
+			alt: "A person in a kitchen looking over a tremendous amount of chips, bread, and other food.",
+			caption: "Lunch crew looks a bit hungry...",
+		},
+		{
+			file: "sat-0186.jpg",
+			alt: "A lit fireplace surrounded by safety grates.",
+			caption: "Keeping warm in the Spring.",
+		},
+		{
+			file: "sat-0187.jpg",
+			alt: "A table with various stickers, pins, posters, and other crafts for sale.",
+			caption: "One of the tables at the dealers den.",
+		},
+		{
+			file: "sat-0222.jpg",
+			alt: 'Two tables. One has the words "Scheme & Scamper" on it and a lot of stickers and pins and prints for sale. The other has some prints for sale and two people working on artwork.',
+			caption: dealers_den,
+		},
+		{
+			file: "sat-0191.jpg",
+			alt: "A person sitting on a couch working on a moderately-sized remote-controlled plane.",
+			caption: "This remote-controlled plane flew and it was awesome.",
+		},
+		{
+			file: "sat-0195.jpg",
+			alt: "A small stream surrounded by bush.",
+			caption: "Very near to the campsite is this stream.",
+		},
+		{
+			file: "sat-0196.jpg",
+			alt: "A small stream surrounded by bush. It runs slightly faster over rocks.",
+			caption: "This looks fun to stand in!",
+		},
+		{
+			file: "sat-0205.jpg",
+			alt: "A person standing in a small stream. They're doing double peace signs but their face has a neutral expression.",
+			caption: "They had fun I promise.",
+		},
+		{
+			file: "sat-0212.jpg",
+			alt: "A lawn surrounded by native bush.",
+			caption: "The place was very well maintained!",
+		},
+		{
+			file: "sat-0213.jpg",
+			alt: "A treehouse made of sheet metal with a tire swing attached.",
+			caption: "Who wants to get pushed on the swing?",
+		},
+		{
+			file: "sat-0214.jpg",
+			alt: "A large lawn with trees surrounding it. There is also a bench and a picnic table.",
+			caption: "Somehow, none of us had a lunch out here.",
+		},
+		{
+			file: "sat-0220.jpg",
+			alt: "A rusted metal barrel surrounded by stones and benches to sit on, clearly used for a campfire.",
+			caption: "Put Birch in the contraption.",
+		},
+		{
+			file: "sat-0246.jpg",
+			alt: "Three people smiling at the camera during a party. Two people have beers. The person in the center has a fursuit head and paws on, while the one on the right has a black fox mask on.",
+			caption: "The night party. Alcohol was consumed.",
+		},
+		{
+			file: "sat-0248.jpg",
+			alt: "Two people smiling during a party. Each are holding one light. The person on the right has a fursuit head and paws on.",
+			caption: "We had glowsticks. They went anywhere and everywhere.",
+		},
 		{ file: "sat-0256.jpg", alt: "", caption: "" },
 		{ file: "sat-0261.jpg", alt: "", caption: "" },
 		{ file: "sat-0263.jpg", alt: "", caption: "" },
@@ -197,3 +277,52 @@
 		{ file: "mon-0534.jpg", alt: "", caption: "" },
 	];
 </script>
+
+{#snippet link(href: string, content: string)}
+	<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
+	<a {href} target="_blank" rel="noopener noreferrer">
+		{content}
+	</a>
+{/snippet}
+
+{#snippet whare()}
+	<p>
+		The Waimate Meeting Place.
+		{@render link(
+			"https://www.waimate2gether.co.nz/meeting-place",
+			"Visit this website for more info."
+		)}
+	</p>
+{/snippet}
+
+{#snippet silo_art()}
+	<p>
+		The Waimate silo art!
+		{@render link(
+			"https://www.waimate.org.nz/silo-art",
+			"Visit this website for more info."
+		)}
+	</p>
+{/snippet}
+
+{#snippet dealers_den()}
+	<p>
+		The dealer's den! Leftmost is Feitan of The Wolvin Den ({@render link(
+			"https://t.me/wolvinden",
+			"TG Channel"
+		)}) ({@render link("https://x.com/Wolfo_Fei", "Twitter")}) ({@render link(
+			"https://www.furaffinity.net/user/crownedwolfo",
+			"FA"
+		)}). Next to them selling prints is Antimony ({@render link(
+			"https://t.me/antimonynzart",
+			"TG Channel"
+		)}) ({@render link(
+			"https://bsky.app/profile/antimonynz.bsky.social",
+			"Bsky"
+		)}) ({@render link("https://www.furaffinity.net/user/antimonynz", "FA")}).
+		The unmanned Scheme & Scamper table belongs to Razmus/Jasper ({@render link(
+			"https://t.me/Razmus_Star",
+			"TG DMs"
+		)}) ({@render link("https://vgen.co/Scheme-and-Scamper", "VGen")})
+	</p>
+{/snippet}

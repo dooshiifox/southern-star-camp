@@ -144,17 +144,19 @@
 					loading="lazy"
 				/>
 			</div>
-			<div class="text text-text">
-				{#if img.caption === ""}
-					<!-- intentionally render nothing -->
-				{:else if typeof img.caption === "string"}
+			{#if img.caption === ""}
+				<!-- intentionally render nothing -->
+			{:else if typeof img.caption === "string"}
+				<div class="text text-text text-body">
 					<p>
 						{img.caption}
 					</p>
-				{:else}
+				</div>
+			{:else}
+				<div class="text text-text text-body">
 					{@render img.caption()}
-				{/if}
-			</div>
+				</div>
+			{/if}
 		</div>
 	{/if}
 </dialog>
