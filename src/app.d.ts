@@ -7,7 +7,10 @@ declare global {
 		// interface Error {}
 		// interface Locals {}
 		// interface PageData {}
-		// interface PageState {}
+		interface PageState {
+			open?: boolean;
+			index?: number;
+		}
 		// interface Platform {}
 	}
 }

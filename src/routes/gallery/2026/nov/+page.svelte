@@ -1,10 +1,12 @@
 <script lang="ts">
 	import { resolve } from "$app/paths";
 	import type { Picture } from "@sveltejs/enhanced-img";
-	import { tick } from "svelte";
+	import { tick, untrack } from "svelte";
 	import LeftIcon from "~icons/feather/arrow-left";
 	import RightIcon from "~icons/feather/arrow-right";
 	import { FILES } from "./Files.svelte";
+	import { goto } from "$app/navigation";
+	import { page } from "$app/state";
 
 	const IMAGE_MODULES = import.meta.glob(
 		"/static/gallery/summer2026/*.{jpg,jpeg,png,webp}",
@@ -42,27 +44,65 @@
 	}
 
 	let dialog: HTMLDialogElement;
-	let image_index = $state(0);
+
+	let state = $derived({
+		open: page.state?.open ?? false,
+		index: page.state?.index ?? 0,
+	});
+
+	function update_state(new_state: Partial<typeof state>) {
+		state = {
+			...state,
+			...new_state,
+		};
+		goto(resolve("/gallery/2026/nov"), {
+			shallow: true,
+			persistState: true,
+			state,
+		});
+	}
 
 	function set_image_index(to: number) {
 		const len = FILES.length;
 		// euler mod
-		image_index = ((to % len) + len) % len;
+		const real_index = ((to % len) + len) % len;
+		update_state({
+			index: real_index,
+		});
 	}
-
 	function onkeydown(e: KeyboardEvent) {
 		if (!dialog.open) {
 			return;
 		}
 		if (e.key === "ArrowLeft") {
-			set_image_index(image_index - 1);
+			set_image_index(state.index - 1);
 			e.preventDefault();
 		}
 		if (e.key === "ArrowRight") {
-			set_image_index(image_index + 1);
+			set_image_index(state.index + 1);
 			e.preventDefault();
 		}
 	}
+
+	$effect(() => {
+		const observer = new MutationObserver((events) => {
+			for (const event of events) {
+				if (event.attributeName === "open") {
+					update_state({ open: dialog.open });
+				}
+			}
+		});
+		observer.observe(dialog, { attributes: true });
+		return () => {
+			observer.disconnect();
+		};
+	});
+	$effect(() => {
+		const asked_to_be_open = untrack(() => state.open);
+		if (asked_to_be_open) {
+			dialog.showModal();
+		}
+	});
 </script>
 
 <svelte:window {onkeydown} />
@@ -76,44 +116,47 @@
 		}
 	}}
 >
-	{let img = $derived(FILES[image_index])}
-	<div class="dialog-img">
-		<button
-			class="left-action"
-			aria-label="Previous image"
-			type="button"
-			onclick={() => set_image_index(image_index - 1)}
-		>
-			<LeftIcon class="text-sm" />
-		</button>
-		<button
-			class="right-action"
-			aria-label="Next image"
-			type="button"
-			onclick={() => set_image_index(image_index + 1)}
-		>
-			<RightIcon class="text-sm" />
-		</button>
+	{let img = $derived(state.open && FILES[state.index])}
 
-		<div class="picture">
-			<enhanced:img
-				src={IMAGE_MODULES_FILENAME[img.file].default}
-				alt={img.alt}
-				loading="lazy"
-			/>
+	{#if img}
+		<div class="dialog-img">
+			<button
+				class="left-action"
+				aria-label="Previous image"
+				type="button"
+				onclick={() => set_image_index(state.index - 1)}
+			>
+				<LeftIcon class="text-sm" />
+			</button>
+			<button
+				class="right-action"
+				aria-label="Next image"
+				type="button"
+				onclick={() => set_image_index(state.index + 1)}
+			>
+				<RightIcon class="text-sm" />
+			</button>
+
+			<div class="picture">
+				<enhanced:img
+					src={IMAGE_MODULES_FILENAME[img.file].default}
+					alt={img.alt}
+					loading="lazy"
+				/>
+			</div>
+			<div class="text text-text">
+				{#if img.caption === ""}
+					<!-- intentionally render nothing -->
+				{:else if typeof img.caption === "string"}
+					<p>
+						{img.caption}
+					</p>
+				{:else}
+					{@render img.caption()}
+				{/if}
+			</div>
 		</div>
-		<div class="text text-text">
-			{#if img.caption === ""}
-				<!-- intentionally render nothing -->
-			{:else if typeof img.caption === "string"}
-				<p>
-					{img.caption}
-				</p>
-			{:else}
-				{@render img.caption()}
-			{/if}
-		</div>
-	</div>
+	{/if}
 </dialog>
 
 <div class="header">
@@ -134,7 +177,7 @@
 		{#if file.file in IMAGE_MODULES_FILENAME}
 			<button
 				onclick={() => {
-					image_index = i;
+					set_image_index(i);
 					tick().then(() => {
 						dialog.showModal();
 					});

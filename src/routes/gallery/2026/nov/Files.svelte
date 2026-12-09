@@ -127,7 +127,11 @@
 			alt: "Two people sitting on a couch. Both are smiling at the camera, though the left is sticking their tongue out and doing a peace sign.",
 			caption: "Two bros chillin on a sofa one foot apart cause they are gay.",
 		},
-		{ file: "fri-0146.jpg", alt: "", caption: "" },
+		{
+			file: "fri-0146.jpg",
+			alt: "A nighttime shot of part of the camp building. It's hard to see much.",
+			caption: "Goodnight camp!",
+		},
 		{ file: "sat-0148.jpg", alt: "", caption: "" },
 		{ file: "sat-0153.jpg", alt: "", caption: "" },
 		{ file: "sat-0161.jpg", alt: "", caption: "" },
