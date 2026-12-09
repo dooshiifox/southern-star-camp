@@ -186,6 +186,7 @@
 				}}
 				aria-label="Open image"
 				type="button"
+				class="img-big"
 			>
 				<enhanced:img
 					src={IMAGE_MODULES_FILENAME[file.file].default}
@@ -194,6 +195,29 @@
 					loading="lazy"
 				/>
 			</button>
+
+			<div class="img-small">
+				<enhanced:img
+					src={IMAGE_MODULES_FILENAME[file.file].default}
+					alt={file.alt}
+					sizes="640px"
+					loading="lazy"
+				/>
+
+				{#if file.caption === ""}
+					<!-- intentionally render nothing -->
+				{:else if typeof file.caption === "string"}
+					<div class="text text-text text-body">
+						<p>
+							{file.caption}
+						</p>
+					</div>
+				{:else}
+					<div class="text text-text text-body">
+						{@render file.caption()}
+					</div>
+				{/if}
+			</div>
 		{/if}
 	{/each}
 </div>
@@ -206,6 +230,10 @@
 		/* https://css-tricks.com/prevent-a-page-from-scrolling-while-a-dialog-is-open/ */
 		overscroll-behavior: contain;
 		overflow: hidden;
+
+		@media screen and (width < 1024px) {
+			display: none !important;
+		}
 
 		&::backdrop {
 			background: rgba(0, 0, 0, 0.75);
@@ -277,17 +305,17 @@
 	}
 
 	.header {
-		padding: 3rem 6rem 4rem;
+		padding: 3rem 2rem 4rem;
 		background: var(--bg-highlight);
+		width: 100%;
+		max-width: 64rem;
+		margin-inline: auto;
 		p {
 			margin-top: 1rem;
 		}
 
 		@media screen and (width >= 1024px) {
 			div {
-				width: 100%;
-				max-width: 64rem;
-				margin-inline: auto;
 				text-align: center;
 			}
 		}
@@ -309,11 +337,15 @@
 			padding: 2rem 4rem;
 		}
 
-		button :global {
+		.img-big :global {
+			display: none;
+			@media screen and (width >= 1024px) {
+				display: block;
+			}
+
 			background: var(--bg-highlight);
 			padding: 2px;
 			border-radius: 2px;
-			display: block;
 			color: inherit;
 			text-align: left;
 			border: none;
@@ -334,6 +366,21 @@
 
 			&:hover {
 				transform: scale(1.02);
+			}
+		}
+
+		.img-small :global {
+			display: block;
+			@media screen and (width >= 1024px) {
+				display: none;
+			}
+
+			.text {
+				width: 100%;
+				background-color: var(--bg-highlight);
+				padding: 0.75rem 1.5rem;
+				border-radius: 2px;
+				text-align: center;
 			}
 		}
 	}
