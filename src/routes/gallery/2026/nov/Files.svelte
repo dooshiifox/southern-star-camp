@@ -13,19 +13,17 @@
 		{
 			file: "asset-logo.png",
 			alt: 'Digital art. A starry background with a constellation of a paw in the center. Around it are the words "Southern Star Summer Camp"',
-			caption: "The wonderful logo drawn by @Razmus_star",
+			caption: logo,
 		},
 		{
 			file: "asset-poster.jpg",
 			alt: "Digital art. Four furries sit around a campfire. One, a warthog, points to the starry sky, where a constellation of a paw and the southern cross can be seen.",
-			caption:
-				"The poster for the Summer camp drawn by @Razmus_star. The horse is a reference to the Waimate White Horse",
+			caption: poster,
 		},
 		{
 			file: "asset-sticker-color.png",
 			alt: 'Digital art. A circular design. Around the outside are the the words "Southern Star Summer Camp". In the middle is a tree with a paw on it and "2026"',
-			caption:
-				"A sticker designed by @Razmus_star. Everyone attending camp got one!",
+			caption: sticker,
 		},
 		{
 			file: "asset-badge-camper.png",
@@ -42,7 +40,7 @@
 		{
 			file: "asset-logo-large.png",
 			alt: "Digital art. A starry background with a constellation of a paw in the center.",
-			caption: "A taller version of the logo drawn by @Razmus_star",
+			caption: logo_tall,
 		},
 		{
 			file: "fri-0010.jpg",
@@ -269,7 +267,7 @@
 		{
 			file: "sat-0191.jpg",
 			alt: "A person sitting on a couch working on a moderately-sized remote-controlled plane.",
-			caption: "Assemling another one.",
+			caption: "Assembling another one.",
 		},
 		{
 			file: "sat-0195.jpg",
@@ -616,6 +614,33 @@
 	</a>
 {/snippet}
 
+{#snippet raz()}
+	Razmus/Jasper ({@render link("https://t.me/Razmus_Star", "TG DMs")}) ({@render link(
+		"https://vgen.co/Scheme-and-Scamper",
+		"VGen"
+	)})
+{/snippet}
+
+{#snippet logo()}
+	<p>The wonderful logo drawn by {@render raz()}</p>
+{/snippet}
+{#snippet poster()}
+	<p>
+		The poster for the Summer camp drawn by {@render raz()}. The horse is a
+		reference to the Waimate White Horse monument.
+	</p>
+{/snippet}
+{#snippet sticker()}
+	<p>
+		A sticker designed by {@render raz()}. Everyone attending camp got one!
+	</p>
+{/snippet}
+{#snippet logo_tall()}
+	<p>
+		A taller version of the logo, drawn by {@render raz()}.
+	</p>
+{/snippet}
+
 {#snippet whare()}
 	<p>
 		The Waimate Meeting Place.
@@ -651,10 +676,7 @@
 			"https://bsky.app/profile/antimonynz.bsky.social",
 			"Bsky"
 		)}) ({@render link("https://www.furaffinity.net/user/antimonynz", "FA")}).
-		The unmanned Scheme & Scamper table belongs to Razmus/Jasper ({@render link(
-			"https://t.me/Razmus_Star",
-			"TG DMs"
-		)}) ({@render link("https://vgen.co/Scheme-and-Scamper", "VGen")})
+		The unmanned Scheme & Scamper table belongs to {@render raz()}
 	</p>
 {/snippet}
 
