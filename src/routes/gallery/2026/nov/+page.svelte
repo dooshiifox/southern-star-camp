@@ -176,7 +176,8 @@
 
 <div class="gallery">
 	{#each FILES as file, i (file.file)}
-		{#if file.file in IMAGE_MODULES_FILENAME}
+		{let src = $derived(IMAGE_MODULES_FILENAME[file.file])}
+		{#if src !== undefined}
 			<button
 				onclick={() => {
 					set_image_index(i);

@@ -50,9 +50,30 @@
 			caption: "The first picture taken on camp!",
 		},
 		{
+			file: "polaroid-m6.jpg",
+			alt: "Scan of polaroid. Someone holds a peace sign in front of a whiteboard.",
+			caption:
+				"The polaroid whiteboard! And, of course, the first photo on it!",
+		},
+		{
+			file: "telegram_allotrope_2026-11-20_14-59.jpg",
+			alt: "A melon with a crudely-drawn eye on it sitting on a windowsill.",
+			caption: "This stayed in the bunk room watching for the whole camp.",
+		},
+		{
+			file: "lilac_1526.jpg",
+			alt: "Three people sit at a table, with a couple more in the background. One person is eating chips, another is on their phone.",
+			caption: "Gotta pass time waiting for everyone else to show.",
+		},
+		{
 			file: "fri-0011.jpg",
 			alt: "A half-eaten slice of cake sits on a short metal pole outside.",
 			caption: "Are you sure you still wanna eat that?",
+		},
+		{
+			file: "lilac_1534.jpg",
+			alt: "Three people sit around a table in a kitchen, smiling at the camera. On the table is an open bag of chips and some paper and scissors.",
+			caption: "Kitchen crew got aquainted with their prison quickly.",
 		},
 		{
 			file: "fri-0012.jpg",
@@ -101,6 +122,12 @@
 			caption: "Friends got made quickly.",
 		},
 		{
+			file: "polaroid-g4.jpg",
+			alt: "Scan of polaroid. Five people sit around a small coffee table playing Uno. Another person is standing.",
+			caption:
+				"One can only imagine how loud it would be when someone forgets to say Uno.",
+		},
+		{
 			file: "fri-0059.jpg",
 			alt: "Two people looknig at the camera with a fursuit head, paws, and a tail on. One is a canid while the other is a cat.",
 			caption: "I'm shocked it took until dusk for anyone to start suiting.",
@@ -116,9 +143,19 @@
 			caption: "Everyone was excited to show off their hobbies.",
 		},
 		{
+			file: "lilac_1551.jpg",
+			alt: "A person standing outside is catching a handmade remote-controlled plane and holding a remote controller for it. They're smiling.",
+			caption: "Thing is, everyone's hobbies are so awesome.",
+		},
+		{
 			file: "fri-0063.jpg",
 			alt: "Someone standing whilst holding an iPad and a cup. The screen shows a stylised drawing of a warthog.",
 			caption: "Camps are exhausting. Gotta stay awake somehow!",
+		},
+		{
+			file: "polaroid-4.jpg",
+			alt: "Scan of polaroid. One person does a double thumbs-up while someone in the background looks and smiles.",
+			caption: "The caffiene hit.",
 		},
 		{
 			file: "fri-0142.jpg",
@@ -130,6 +167,27 @@
 			file: "fri-0145.jpg",
 			alt: "Two people sitting on a couch. Both are smiling at the camera, though the left is sticking their tongue out and doing a peace sign.",
 			caption: "Two bros chillin on a sofa one foot apart cause they are gay.",
+		},
+		{
+			file: "lilac_1557.jpg",
+			alt: "Six people sit around a table playing an unknown board game. One is looking at the camera, the rest seem focused.",
+			caption: "Seems intense.",
+		},
+		{
+			file: "polaroid-bingus.jpg",
+			alt: "Scan of a sticker. The bottom two-thirds are a correctly-printed warthog fursona, while the top third is a crudely-drawn face for it in permanent marker.",
+			caption: "The sticker printer failed halfway through. Tragic.",
+		},
+		{
+			file: "polaroid-m4.jpg",
+			alt: "Scan of polaroid. A person holds up a large hand-crafted remote-controlled aeroplane. They look proud of themselves.",
+			caption: "Proud.",
+		},
+		{
+			file: "polaroid-m8.jpg",
+			alt: "Scan of polaroid. Two people sit on a couch casually, with one person's long tail wrapped around both of them.",
+			caption:
+				"Two more bros chillin on a sofa. Damn you'd think this is a furry event with how many gay men there are.",
 		},
 		{
 			file: "fri-0146.jpg",
@@ -147,9 +205,25 @@
 			caption: "Breakfast time!!!",
 		},
 		{
+			file: "polaroid-g9.jpg",
+			alt: "Scan of polaroid. Four hash browns stacked on a plate.",
+			caption:
+				"There weren't enough. There were never going to be enough. Furries crave the potato.",
+		},
+		{
+			file: "lilac_1564.jpg",
+			alt: "Tall silos with paintings on the side are framed by trees.",
+			caption: silo_art,
+		},
+		{
 			file: "sat-0161.jpg",
 			alt: "A trio of people look over a table of items at a farmer's market.",
 			caption: "Anything look good at the Saturday farmer's market?",
+		},
+		{
+			file: "lilac_1566.jpg",
+			alt: "A person in a bird fursuit head is looking through boxes of things as close as they can physically get, with their eyes shielding the light.",
+			caption: "Bird searching for worms?",
 		},
 		{
 			file: "sat-0169.jpg",
@@ -162,9 +236,10 @@
 			caption: whare,
 		},
 		{
-			file: "sat-0173.jpg",
-			alt: "A road on an overcast day. In the background is a silo with a large painting on it.",
-			caption: silo_art,
+			file: "polaroid-levi boom.jpg",
+			alt: "Scan of a sticker. The bottom four-fifths are a correctly-printed canid fursona, while the top fifth is what appears to be a chef hat in permanent marker.",
+			caption:
+				"Bro got a fursona and refsheet designed for him AT CAMP. Awesome.",
 		},
 		{
 			file: "sat-0177.jpg",
@@ -187,9 +262,14 @@
 			caption: dealers_den,
 		},
 		{
+			file: "polaroid-s7.jpg",
+			alt: "Scan of polaroid. Someone works on a laptop and tablet drawing. They are selling art and have examples on the table in front of them.",
+			caption: "Hard at work.",
+		},
+		{
 			file: "sat-0191.jpg",
 			alt: "A person sitting on a couch working on a moderately-sized remote-controlled plane.",
-			caption: "This remote-controlled plane flew and it was awesome.",
+			caption: "Assemling another one.",
 		},
 		{
 			file: "sat-0195.jpg",
@@ -227,6 +307,16 @@
 			caption: "Put Birch in the contraption.",
 		},
 		{
+			file: "telegram_birch_2026-11-21_17-51.jpg",
+			alt: "A car boot with at least nine bags of corn chips visible.",
+			caption: "Furries get hungry.",
+		},
+		{
+			file: "polaroid-m2.jpg",
+			alt: "Scan of polaroid. Three people sit in front of a TV playing games, although the screen is not visible.",
+			caption: "I believe some intense racing was taking place.",
+		},
+		{
 			file: "sat-0246.jpg",
 			alt: "Three people smiling at the camera during a party. Two people have beers. The person in the center has a fursuit head and paws on, while the one on the right has a black fox mask on.",
 			caption: "The night party. Alcohol was consumed.",
@@ -237,9 +327,24 @@
 			caption: "We had glowsticks. They went anywhere and everywhere.",
 		},
 		{
+			file: "telegram_hurd_2026-11-21_22-43.jpg",
+			alt: "Multiple people standing around in a room lit only by a disco ball and glowsticks. Several are in partial fursuits.",
+			caption: "Everyone was a little nervous at the start.",
+		},
+		{
 			file: "sat-0256.jpg",
 			alt: "Multiple people dancing in the dark at a party. A disco ball shines colours on the floor.",
-			caption: "Once we started, the dance floor was active for an hour.",
+			caption: "But once we started, the dance floor was active for an hour.",
+		},
+		{
+			file: "polaroid-h3.jpg",
+			alt: "Scan of polaroid. Three people in partial fursuits pose for the camera.",
+			caption: "Suiters love the camera.",
+		},
+		{
+			file: "polaroid-m1.jpg",
+			alt: "Scan of polaroid. Someone sits at a laptop with a DJ station next to them. They are pointing to themself.",
+			caption: "The master behind the stage.",
 		},
 		{
 			file: "sat-0261.jpg",
@@ -250,6 +355,11 @@
 			file: "sat-0263.jpg",
 			alt: "Two people are lightly dancing. One holds two bright glowsticks. The other is in a red dragon fursuit head and paws.",
 			caption: "Not everyone had the same energy as the others.",
+		},
+		{
+			file: "polaroid-9.jpg",
+			alt: "Scan of polaroid. People sit at a table. There are numerous bottles of various alcohols.",
+			caption: "Everything from beer to whiskey.",
 		},
 		{
 			file: "sat-0280.jpg",
@@ -285,6 +395,11 @@
 			file: "sun-0305.jpg",
 			alt: "Three people pose in front of a questionably-AI Minecraft poster.",
 			caption: "We couldn't tell if it was AI or just rain damage. Thoughts?",
+		},
+		{
+			file: "telegram_cinnabar_2026-11-22_12-17.jpg",
+			alt: "Two cars are parked on the side of the road. Several people stand around it, some of them walking across the road.",
+			caption: "Some of us got a little lost.",
 		},
 		{
 			file: "sun-0313.jpg",
@@ -399,7 +514,38 @@
 		{
 			file: "sun-0371.jpg",
 			alt: "A group of people sit around a campfire at night.",
-			caption: "There was a much bigger bonfire with fireworks too.",
+			caption: "There were fireworks too.",
+		},
+		{
+			file: "polaroid-h2.jpg",
+			alt: "Scan of polaroid. A selfie of two people smiling for the camera.",
+			caption: "Chilling by the fire.",
+		},
+		{
+			file: "telegram_lilac_2026-11-22_22-48.jpg",
+			alt: "A selfie of a person pointing back at a large fire behind them, emulating the pointing soyjak face.",
+			caption: '"6 7 awawawawawawa 6 7"',
+		},
+		{
+			file: "telegram_cinnabar_2026-11-23_00-28.jpg",
+			alt: "A person in a dragon partial fursuit stands in front of a large bonfire. Only their silhouette is visible.",
+			caption: "ROOOAARRRRRR!!!!",
+		},
+		{
+			file: "telegram_levi_2026-11-23_00-29.jpg",
+			alt: "A person stands in front of a large bonfire, hands like claws. Only their silhouette is visible.",
+			caption:
+				"WARNING: Wolf Season! It will hunt you when it has the most aura.",
+		},
+		{
+			file: "telegram_campbell_2026-11-23_00-42.jpg",
+			alt: "Three people stand illuminated in orange by an offscreen fire. Two have fursuit heads on, one has their hands on their hips.",
+			caption: "Watching the world burn.",
+		},
+		{
+			file: "telegram_neuro-max_2026-11-23_00-45.jpg",
+			alt: "Two people stand with an arm around the other, facing the camera. One is in a cowboy hat, the other in a wolf fursuit head. Behind them roars the tip of a fire.",
+			caption: "Boys at the bonfire.",
 		},
 		{
 			file: "mon-0478.jpg",
@@ -409,7 +555,7 @@
 		{
 			file: "mon-0488.jpg",
 			alt: "A person in a dog hat with lanyards and badges covering their face.",
-			caption: "That is not a staff member or a German shephard.",
+			caption: "That is not a staff member, nor a German shephard.",
 		},
 		{
 			file: "mon-0493.jpg",
@@ -460,66 +606,6 @@
 			alt: "About 15 people sitting in a cafe looking at the camera.",
 			caption: "See you next year!",
 		},
-		// EXTENDED UNSORTED
-		{
-			file: "telegram_neuro-max_2026-11-23_00-45.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_campbell_2026-11-23_00-42.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_levi_2026-11-23_00-29.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_cinnabar_2026-11-23_00-28.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_lilac_2026-11-22_22-48.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_cinnabar_2026-11-22_12-17.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_hurd_2026-11-21_22-43.jpg",
-			alt: "",
-			caption: "",
-		},
-		{
-			file: "telegram_birch_2026-11-21_17-51.jpg",
-			alt: "",
-			caption: "Furries get hungry.",
-		},
-		{
-			file: "telegram_allotrope_2026-11-20_14-59.jpg",
-			alt: "",
-			caption: "",
-		},
-		{ file: "polaroid-4.jpg", alt: "", caption: "" },
-		{ file: "polaroid-9.jpg", alt: "", caption: "" },
-		{ file: "polaroid-bingus.jpg", alt: "", caption: "" },
-		{ file: "polaroid-g4.jpg", alt: "", caption: "" },
-		{ file: "polaroid-g9.jpg", alt: "", caption: "" },
-		{ file: "polaroid-h2.jpg", alt: "", caption: "" },
-		{ file: "polaroid-h3.jpg", alt: "", caption: "" },
-		{ file: "polaroid-levi boom.jpg", alt: "", caption: "" },
-		{ file: "polaroid-m1.jpg", alt: "", caption: "" },
-		{ file: "polaroid-m2.jpg", alt: "", caption: "" },
-		{ file: "polaroid-m4.jpg", alt: "", caption: "" },
-		{ file: "polaroid-m6.jpg", alt: "", caption: "" },
-		{ file: "polaroid-m8.jpg", alt: "", caption: "" },
-		{ file: "polaroid-s7.jpg", alt: "", caption: "" },
 	];
 </script>
 
